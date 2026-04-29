@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+
+  <!-- Form view -->
+  <div id="form-view">
+    <div class="eyebrow">We'd love to hear from you</div>
+    <h1>Share your <em>thoughts</em></h1>
+    <p class="subtitle">Your feedback helps us grow. Fill in the form below and we'll take it from there.</p>
+
+    <form id="feedback-form" novalidate>
+
+      <div class="field" id="field-name">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Jane Doe" autocomplete="name">
+        <span class="field-error">Please enter your name.</span>
+      </div>
+
+      <div class="field" id="field-email">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="jane@example.com" autocomplete="email">
+        <span class="field-error">Please enter a valid email address.</span>
+      </div>
+
+      <div class="field" id="field-subject">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" placeholder="What's this about?">
+        <span class="field-error">Please enter a subject.</span>
+      </div>
+
+      <div class="field" id="field-message">
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Tell us what's on your mind…"></textarea>
+        <span class="field-error">Please write your message.</span>
+      </div>
+
+      <button type="submit" id="submit-btn">
+        <span class="btn-inner">
+          <span id="btn-text">Send Feedback</span>
+          <span class="spinner" id="spinner"></span>
+        </span>
+      </button>
+
+    </form>
+  </div>
+
+  <!-- Success view -->
+  <div class="success-screen" id="success-view">
+    <div class="success-icon">💌</div>
+    <h2>Feedback received!</h2>
+    <p>Thank you for taking the time to share your thoughts with us. We truly appreciate it.</p>
+    <button class="btn-again" id="btn-again">Submit another response</button>
+  </div>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
